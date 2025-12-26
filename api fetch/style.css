@@ -1,0 +1,105 @@
+.cart {
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+    box-shadow: 2px 2px 5px;
+    border-radius: 10px;
+    width: fit-content;
+    padding: 20px;
+    transition: 0.7s;
+}
+.cart img {
+    width: 200px;
+
+}
+.cart:hover {
+    transform: translateY(-7px);
+    transition: 0.7s;
+}
+#content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+    justify-content: center;
+}
+.cart h1 {
+    font-size: large;
+    font-family: sans-serif;
+    width: 200px;
+}
+.cart p {
+    background-color: rgba(255, 255, 0, 0.769);
+    width: fit-content;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* width: 100vw; */
+    background-color: gainsboro;
+}
+body>h1 {
+    text-align: center;
+    font-family: sans-serif;
+    color: rgba(128, 0, 128, 0.74);
+    background: -webkit-linear-gradient(40deg, rgb(213, 46, 46), rgb(52, 52, 142), rgb(61, 188, 61));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 50px;
+    text-transform: uppercase;
+    animation: 5s float infinite;
+    width: fit-content;
+    border-radius: 12px;
+    padding: 10px;
+
+}
+@keyframes float {
+    0%,
+    100% {
+        transform: translateY(0px) rotate(0deg);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    25% {
+        transform: translateY(-8px) rotate(2deg);
+        box-shadow: 0 15px 35px rgba(255, 107, 107, 0.4);
+    }
+
+    50% {
+        transform: translateX(5px) translateY(-12px) rotate(-1deg);
+        box-shadow: 0 20px 40px rgba(254, 202, 87, 0.4);
+    }
+
+    75% {
+        transform: translateX(-5px) translateY(-8px) rotate(1deg);
+        box-shadow: 0 15px 35px rgba(255, 107, 107, 0.4);
+    }
+}
+button {
+    padding: 5px;
+    height: fit-content;
+    border-radius: 5px;
+    font-family: sans-serif;
+    border: none;
+    box-shadow: 1px 1px 2px;
+}
+
+.jar {
+    display: flex;
+    gap: 10px;
+}
+
+#edit {
+    background-color: rgba(56, 56, 180, 0.881);
+    color: white;
+}
+
+#delete {
+    background-color: rgba(222, 42, 42, 0.808);
+    color: white;
+
+}
